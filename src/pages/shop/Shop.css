@@ -1,0 +1,18 @@
+.shop{
+  width: 100%;
+  min-height: 100vh;
+}
+.heading{
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  color: black;
+  font-weight: bolder;
+  font-size: 40px;
+}
+.icon{
+  color: orange;
+}
+span{
+  text-shadow: 2px 4px 5px rgba(0, 0, 0, 0.397);
+}
